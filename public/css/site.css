@@ -118,3 +118,14 @@ body[data-theme=dark] .status.accepted{color:#f2c15b}
 .study-figure img{display:block;width:100%;height:auto;background:#fff}
 .study-figure figcaption{font-family:'DM Mono',monospace;font-size:12.5px;line-height:1.5;color:var(--muted);padding:10px 12px;border-top:1px solid var(--line)}
 @media(min-width:1000px){.study-content:has(.study-figure){grid-template-columns:1.2fr .8fr;gap:5%}.study-content:has(.study-figure) .study-text h2{font-size:clamp(43px,4.4vw,64px)}}
+/* 1 Dec 2026: BARCAS and the arcade in the header. Pills on wide screens; highlighted rows in the mobile menu. */
+.nav-pill{display:inline-flex;align-items:center;gap:7px;padding:11px 13px;border:1px solid var(--line);font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap;transition:border-color .2s,background .2s,color .2s}
+.nav-pill svg{width:13px;height:13px;flex:none}
+.nav-pill:hover{border-color:var(--accent);color:var(--accent)}
+.nav-pill-barcas{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.nav-pill-barcas:hover{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.nav-extra{display:none}
+@media(max-width:1320px){.nav-links{gap:20px}.nav-right{gap:9px}.nav-pill{padding:11px 10px}}
+@media(max-width:1240px){.nav-pill{width:42px;height:42px;padding:0;justify-content:center}.nav-pill>span{display:none}.nav-pill svg{width:16px;height:16px}.nav-links{gap:16px}}@media(max-width:1060px){.nav{gap:16px}.nav-links{gap:12px}.logo-type{display:none}}
+@media(max-width:900px){.nav-pill{display:none}.nav-links .nav-extra{display:flex;align-items:center;gap:10px;font-family:'DM Mono',monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}.nav-links .nav-extra svg{width:14px;height:14px;flex:none}.nav-links .nav-extra-barcas{margin-top:12px;background:var(--ink);color:var(--bg);border:0}.nav-links .nav-extra:last-child{border:1px solid var(--line);margin-top:8px}}
+@media(max-width:900px){.nav-links.open{background:var(--bg);padding-bottom:26px}}
