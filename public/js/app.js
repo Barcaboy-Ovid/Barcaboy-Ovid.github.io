@@ -24,3 +24,9 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 els.forEach(function(el){var r=el.getBoundingClientRect();el.classList.add('reveal');if(r.top<innerHeight)el.classList.add('in');else io.observe(el);});
 var tick=0;addEventListener("scroll",function(){if(tick)return;tick=requestAnimationFrame(function(){tick=0;els.forEach(function(el){if(!el.classList.contains("in")&&el.getBoundingClientRect().top<innerHeight)el.classList.add("in");});});},{passive:true});
 setTimeout(function(){els.forEach(function(el){el.classList.add("in");});},6000);}catch(e){}})();
+
+// 2026-12-01: lead software recordings (Phasera, Severe Injury Intelligence) play muted while at least half visible,
+// only when motion is allowed and only until the visitor pauses one; nothing is downloaded before it nears the viewport.
+(function(){try{var vs=[].slice.call(document.querySelectorAll('video[data-autoplay]'));if(!vs.length||!('IntersectionObserver' in window))return;var rm=matchMedia('(prefers-reduced-motion: reduce)');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&!rm.matches&&!v.dataset.userPaused){v.preload='auto';v.play().catch(function(){});}else if(!e.isIntersecting&&!v.paused){v.dataset.autoPaused='1';v.pause();}});},{threshold:0.5});
+vs.forEach(function(v){v.addEventListener('pause',function(){if(!v.dataset.autoPaused&&document.visibilityState==='visible')v.dataset.userPaused='1';delete v.dataset.autoPaused;});v.addEventListener('play',function(){delete v.dataset.userPaused;});io.observe(v);});}catch(e){}})();
