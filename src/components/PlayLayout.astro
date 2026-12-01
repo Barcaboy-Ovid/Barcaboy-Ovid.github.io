@@ -1,0 +1,15 @@
+---
+// Shell for the /play/ pages: Research Library look, theme toggle, root-absolute assets.
+const { title, description, path } = Astro.props;
+const url = `https://barcaboy-ovid.github.io${path}`;
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#f6f4ee"/>
+<title>{title} | Anto Ovid</title><meta name="description" content={description}/><link rel="canonical" href={url}/>
+<meta property="og:type" content="website"/><meta property="og:title" content={`${title} | Anto Ovid`}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/>
+<link rel="icon" href="/favicon.svg"/><link rel="stylesheet" href="/css/library.css"/><link rel="stylesheet" href="/css/games.css"/>
+<script is:inline>try{const t=localStorage.getItem('ovid-theme');document.documentElement.dataset.theme=t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}catch{}</script>
+<script src="/js/library-theme.js" defer is:inline></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><a href="/" class="monogram" aria-label="ao. Anto Ovid home">ao.</a><div class="header-actions"><button id="library-theme" type="button" aria-label="Toggle light and dark mode">◐ <span>Theme</span></button><a href="/play/">All games</a><a href="/">← Portfolio</a></div></header>
+<main id="main"><slot /></main>
+<footer>ANTO OVID G S · NC STATE UNIVERSITY <span>2026</span></footer></body></html>

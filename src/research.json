@@ -1,0 +1,151 @@
+{
+  "lastReviewed": "2026-11-14",
+  "siteStatus": "Research vision — not an established institutional laboratory",
+  "researcher": {
+    "name": "Anto Ovid G S",
+    "shortName": "Anto Ovid",
+    "role": "PhD researcher · Civil Engineering (Construction)",
+    "institution": "North Carolina State University",
+    "advisor": "Prof. Alex Albert",
+    "email": "agnanas@ncsu.edu",
+    "github": "https://github.com/Barcaboy-Ovid",
+    "linkedin": "https://www.linkedin.com/in/anto-ovid/",
+    "orcid": "https://orcid.org/0009-0007-8815-8337",
+    "portrait": "https://barcaboy-ovid.github.io/assets/img/me.jpg",
+    "legacyCv": "https://barcaboy-ovid.github.io/assets/img/ovid/CV.pdf"
+  },
+  "themes": [
+    {
+      "id": "01",
+      "key": "injury",
+      "name": "Injury & incident intelligence",
+      "short": "INJURY INTELLIGENCE",
+      "question": "Which injury patterns justify prevention priorities—and what evidence supports those priorities?",
+      "description": "Interrogate incident records, compare sectors responsibly, and turn epidemiological patterns into actionable research questions.",
+      "methods": [
+        "Occupational injury data",
+        "Statistical inference",
+        "Narrative analysis"
+      ]
+    },
+    {
+      "id": "02",
+      "key": "trust",
+      "name": "Reliable AI for safety decisions",
+      "short": "DECISION INTELLIGENCE",
+      "question": "When should an AI system abstain instead of giving a potentially unsafe answer?",
+      "description": "Study grounded perception, evidence quality, uncertainty, and the gap between apparent model success and safe decisions.",
+      "methods": [
+        "Multimodal AI",
+        "Computer vision",
+        "Failure evaluation"
+      ]
+    },
+    {
+      "id": "03",
+      "key": "robotics",
+      "name": "Human–robot collaboration",
+      "short": "HUMAN–ROBOT SYSTEMS",
+      "question": "How should intelligent machines sense, communicate, and act around construction workers?",
+      "description": "Explore safety-aware navigation, worker-centered interfaces, and simulation-based evaluation of embodied systems.",
+      "methods": [
+        "Robotics",
+        "Simulation",
+        "Human–AI interaction"
+      ]
+    },
+    {
+      "id": "04",
+      "key": "digital",
+      "name": "Digital construction systems",
+      "short": "CONNECTED JOBSITES",
+      "question": "How can digital twins and project data support safer construction operations?",
+      "description": "Connect BIM/VDC, production workflows, and site context with practical decision support.",
+      "methods": [
+        "BIM/VDC",
+        "Digital twins",
+        "Construction operations"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "head-2026",
+      "year": 2026,
+      "status": "Published",
+      "kind": "Journal article",
+      "theme": "injury",
+      "title": "Prioritizing Severe Head Injury Prevention in U.S. Construction by Sector and Injury Pattern",
+      "venue": "Buildings 16(20), 4137",
+      "authors": "Anto Ovid, Alex Albert, Abdullah Alsharef",
+      "url": "https://doi.org/10.3390/buildings16204137",
+      "summary": "A sector-level analysis of 1,485 OSHA reports shows why injury counts and workforce-relative comparisons identify different prevention priorities.",
+      "featured": true
+    },
+    {
+      "id": "meet-2025",
+      "year": 2025,
+      "status": "Published",
+      "kind": "Journal article",
+      "theme": "digital",
+      "title": "Meet2Mitigate: An LLM-Powered Framework for Real-Time Issue Identification and Mitigation from Construction Meeting Discourse",
+      "venue": "Advanced Engineering Informatics 64, 103068",
+      "authors": "G. Chen, A. Alsharef, A. Ovid, A. Albert, E. Jaselskis",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1474034624007195",
+      "summary": "Explores language-model-assisted identification and mitigation of issues discussed in construction meetings.",
+      "featured": true
+    },
+    {
+      "id": "education-2024",
+      "year": 2024,
+      "status": "Published",
+      "kind": "Journal article",
+      "theme": "trust",
+      "title": "ChatGPT as an Educational Resource for Civil Engineering Students",
+      "venue": "Computer Applications in Engineering Education",
+      "authors": "S. M. J. Uddin, A. Albert, M. Tamanna, A. Ovid, A. Alsharef",
+      "url": "https://doi.org/10.1002/cae.22747",
+      "summary": "Examines how generative AI can support engineering education.",
+      "featured": false
+    },
+    {
+      "id": "hazard-2023",
+      "year": 2023,
+      "status": "Published",
+      "kind": "Journal article",
+      "theme": "trust",
+      "title": "Leveraging ChatGPT to Aid Construction Hazard Recognition and Support Safety Education and Training",
+      "venue": "Sustainability 15(9), 7121",
+      "authors": "S. M. J. Uddin, A. Albert, A. Ovid, A. Alsharef",
+      "url": "https://doi.org/10.3390/su15097121",
+      "summary": "Evaluates an intervention integrating ChatGPT into construction-hazard-recognition education.",
+      "featured": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "theme": "trust",
+      "label": "RELIABLE VISION",
+      "title": "Computer vision that knows its limits",
+      "status": "Research prototype",
+      "description": "Evaluating perception failures and unsafe downstream decisions under realistic site ambiguity."
+    },
+    {
+      "id": "p2",
+      "theme": "robotics",
+      "label": "EMBODIED SAFETY",
+      "title": "Safety-aware autonomous navigation",
+      "status": "Research prototype",
+      "description": "Simulation-based investigation of mobile robot behavior around workers and obstacles."
+    },
+    {
+      "id": "p3",
+      "theme": "digital",
+      "label": "SITE INTELLIGENCE",
+      "title": "From site context to preventive controls",
+      "status": "Research direction",
+      "description": "Connecting construction context, evidence and control decisions through interpretable systems."
+    }
+  ]
+}

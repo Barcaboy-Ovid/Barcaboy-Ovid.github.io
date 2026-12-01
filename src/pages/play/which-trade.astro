@@ -1,0 +1,27 @@
+---
+import PlayLayout from '../../components/PlayLayout.astro';
+import data from '../../data/which-trade-data.json';
+---
+<PlayLayout title="Which Trade?" description="A small 3D quiz on real OSHA severe-injury data: which construction trade had the higher rate?" path="/play/which-trade/">
+  <div class="intro"><span>THE ARCADE / WHICH TRADE?</span><h1>Which trade<br/><em>gets hurt more?</em></h1><p>Two specialty trades, one question. Make your guess, then watch the real numbers stack up in hard hats. Each hat is one severe injury per 10,000 worker-years.</p></div>
+  <section id="wt" aria-label="Which Trade quiz">
+    <div class="g-wrap">
+      <div class="g-hud" aria-hidden="true"><span>Round <b id="wt-round">1/8</b></span><span>Score <b id="wt-score">0</b></span><span>Best <b id="wt-best">–</b></span></div>
+      <div id="wt-stage" class="g-stage"></div>
+      <div id="wt-intro" class="g-card">
+        <h2>Eight pairs of trades</h2>
+        <ul><li>Pick the trade you think had the higher <b>rate</b> of reported severe injuries (amputations, hospitalizations and the like), adjusted for how many people work in it.</li><li>Two bonus rounds ask about raw report counts instead. Those can surprise you.</li><li>Keyboard: press 1 or 2, or the arrow keys.</li></ul>
+        <button type="button" id="wt-start" class="g-btn">Start the quiz</button>
+      </div>
+      <div id="wt-end" class="g-card g-card--bottom" hidden><h2 id="wt-end-title"></h2><p id="wt-end-text"></p><p>See every trade, injury type and state in the <a href="/sir/">Severe Injury Intelligence dashboard</a>.</p><button type="button" id="wt-again" class="g-btn">Play again</button></div>
+      <div class="g-fallback">This game needs WebGL, which this browser doesn't provide. The numbers are all in the <a href="/sir/">Severe Injury Intelligence dashboard</a>.</div>
+    </div>
+    <p id="wt-q" class="wt-q">Which trade had the higher severe-injury rate per worker?</p>
+    <div class="wt-picks"><button type="button" id="wt-a" class="wt-pick"></button><button type="button" id="wt-b" class="wt-pick"></button></div>
+    <p id="wt-msg" class="g-msg"></p>
+    <p id="wt-live" class="sr-only" aria-live="polite"></p>
+    <div class="g-row"><button type="button" id="wt-next" class="g-btn" hidden>Next pair</button></div>
+  </section>
+  <p class="g-note">Data: {data.source}. Rates are {data.rateUnit}; employment comes from BLS QCEW private-ownership annual averages. Counts include only injuries that employers reported to OSHA. <a href="/sir/">Explore the dashboard</a>.</p>
+  <script type="module" src="/play/which-trade.js" is:inline></script>
+</PlayLayout>

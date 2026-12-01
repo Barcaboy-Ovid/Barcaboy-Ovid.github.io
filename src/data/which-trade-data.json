@@ -1,0 +1,104 @@
+{
+  "source": "OSHA Severe Injury Reports, specialty trade contractors, 2015–2024, as published in the Severe Injury Intelligence dashboard",
+  "rateUnit": "reported severe injuries per 10,000 worker-years",
+  "rateNote": "State rates use QCEW total covered annual average employment. NAICS industry rates use QCEW private ownership employment with NAICS-prefix fallback.",
+  "dashboardGenerated": "2026-04-20",
+  "trades": [
+    {
+      "id": "ST-01",
+      "short": "Electrical",
+      "name": "Electrical Contractors and Other Wiring Installation Contractors",
+      "reports": 1794,
+      "rate": 3.01,
+      "employment": 5956673
+    },
+    {
+      "id": "ST-02",
+      "short": "Roofing",
+      "name": "Roofing Contractors",
+      "reports": 1408,
+      "rate": 11.29,
+      "employment": 1247492
+    },
+    {
+      "id": "ST-03",
+      "short": "Plumbing & HVAC",
+      "name": "Plumbing, Heating, and Air-Conditioning Contractors",
+      "reports": 1306,
+      "rate": 1.9,
+      "employment": 6878234
+    },
+    {
+      "id": "ST-05",
+      "short": "Poured concrete",
+      "name": "Poured Concrete Foundation and Structure Contractors",
+      "reports": 766,
+      "rate": 6.49,
+      "employment": 1180484
+    },
+    {
+      "id": "ST-06",
+      "short": "Site preparation",
+      "name": "Site Preparation Contractors",
+      "reports": 764,
+      "rate": 4.18,
+      "employment": 1829327
+    },
+    {
+      "id": "ST-07",
+      "short": "Structural steel & precast",
+      "name": "Structural Steel and Precast Concrete Contractors",
+      "reports": 756,
+      "rate": 17.41,
+      "employment": 434243
+    },
+    {
+      "id": "ST-08",
+      "short": "Drywall & insulation",
+      "name": "Drywall and Insulation Contractors",
+      "reports": 512,
+      "rate": 5,
+      "employment": 1024749
+    },
+    {
+      "id": "ST-09",
+      "short": "Framing",
+      "name": "Framing Contractors",
+      "reports": 482,
+      "rate": 16.11,
+      "employment": 299203
+    },
+    {
+      "id": "ST-10",
+      "short": "Masonry",
+      "name": "Masonry Contractors",
+      "reports": 459,
+      "rate": 6.65,
+      "employment": 690370
+    },
+    {
+      "id": "ST-11",
+      "short": "Painting",
+      "name": "Painting and Wall Covering Contractors",
+      "reports": 352,
+      "rate": 3.99,
+      "employment": 881419
+    },
+    {
+      "id": "ST-14",
+      "short": "Finish carpentry",
+      "name": "Finish Carpentry Contractors",
+      "reports": 173,
+      "rate": 3.31,
+      "employment": 523200
+    },
+    {
+      "id": "ST-16",
+      "short": "Glass & glazing",
+      "name": "Glass and Glazing Contractors",
+      "reports": 120,
+      "rate": 5.33,
+      "employment": 225018
+    }
+  ]
+}

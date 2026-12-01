@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://barcaboy-ovid.github.io/sitemap.xml
+Sitemap: https://barcaboy-ovid.github.io/barcas-lab/sitemap.xml
